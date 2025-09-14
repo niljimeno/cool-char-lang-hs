@@ -1,0 +1,4 @@
+status: unfinished
+
+- currently works like normal brainfuck
+- can't do io operations yet
